@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+O Manifesto é o "RG" do seu aplicativo. Ele informa ao sistema Android
+informações essenciais, como nome do pacote, componentes (Activities, Services) e permissões.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+    DECLARAÇÃO DE PERMISSÕES "PERIGOSAS"
+    Estas são as permissões que o usuário precisa aprovar em tempo de execução.
+    -->
+
+    <!-- Permissão para acessar a localização precisa do dispositivo (GPS). -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- Permissão para acessar a localização aproximada (redes Wi-Fi e celular). -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Permissão para usar o hardware da câmera. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+
+    <!--
+    DECLARAÇÃO DE RECURSOS (FEATURES)
+    Informa ao sistema quais recursos de hardware o app utiliza.
+    -->
+
+    <!--
+    Declara que o app usa a câmera. 'android:required="false"' significa que
+    o app pode ser instalado em dispositivos sem câmera, mas a funcionalidade ficará indisponível.
+    -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        tools:targetApi="31">
+
+        <!--
+        A MainActivity é a porta de entrada do nosso app.
+        'exported="true"' permite que ela seja iniciada pelo sistema.
+        -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

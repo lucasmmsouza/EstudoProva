@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Atividade5</string>
+    <string name="TextView">Clique em um marcador para ver as coordenadas.</string>
+    <string name="mapa_travado">Mapa Travado</string>
+    <string name="travar_mapa">Travar Mapa</string>
+</resources>

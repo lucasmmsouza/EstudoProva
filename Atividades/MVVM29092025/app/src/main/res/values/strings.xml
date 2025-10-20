@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MVVM29092025</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Lucas Miguel</string>
+    <string name="nav_header_subtitle">LucasMiguel.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Configurações</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="drawer1periodo">1º Período</string>
+    <string name="drawer2periodo">2º Período</string>
+    <string name="drawer3periodo">3º Período</string>
+    <string name="drawer4periodo">4º Período</string>
+    <string name="drawer5periodo">5º Período</string>
+    <string name="drawer6periodo">6º Período</string>
+</resources>

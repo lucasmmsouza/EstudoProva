@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GsonHttp</string>
+    <string name="id">Digite o ID (1-100):</string>
+    <string name="numero">Digite um número</string>
+    <string name="buscarbt">Buscar por ID</string>
+    <string name="resultado">Resultado aparecerá aqui...</string>
+</resources>
